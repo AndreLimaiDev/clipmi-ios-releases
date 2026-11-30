@@ -24,6 +24,15 @@
       "versions": [
         {
           "version": "0.0.1",
+          "buildVersion": "41",
+          "date": "2026-11-30",
+          "localizedDescription": "Baru: hapus project. Ketuk ⋯ di samping judul project, atau tahan kartu project di daftar, lalu Hapus project. Konfirmasi menampilkan jumlah klip dan ruang yang dibebaskan; video hasil yang sudah tersimpan di Photos tetap ada.",
+          "downloadURL": "https://github.com/AndreLimaiDev/clipmi-ios-releases/releases/download/v0.0.1-41/ClipMI-0.0.1-41.ipa",
+          "size": 52503042,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.0.1",
           "buildVersion": "40",
           "date": "2026-11-30",
           "localizedDescription": "Perbaikan internal: editor klip dan beberapa layar kini memakai kode yang sama dengan ClipMI desktop (Windows dan Mac), jadi perbaikan berikutnya berlaku di semua perangkat. Tampilan di iPhone tidak berubah.",
