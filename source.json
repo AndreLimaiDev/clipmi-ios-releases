@@ -24,6 +24,15 @@
       "versions": [
         {
           "version": "0.0.1",
+          "buildVersion": "40",
+          "date": "2026-11-30",
+          "localizedDescription": "Perbaikan internal: editor klip dan beberapa layar kini memakai kode yang sama dengan ClipMI desktop (Windows dan Mac), jadi perbaikan berikutnya berlaku di semua perangkat. Tampilan di iPhone tidak berubah.",
+          "downloadURL": "https://github.com/AndreLimaiDev/clipmi-ios-releases/releases/download/v0.0.1-40/ClipMI-0.0.1-40.ipa",
+          "size": 52485025,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.0.1",
           "buildVersion": "33",
           "date": "2026-11-28",
           "localizedDescription": "Panel bawah dibuka setengah layar; angka nol di tab disembunyikan; tombol ⋯ transkrip rapi; tempel balasan ChatGPT lebih toleran (kutip lengkung) dengan centang terbaca; Paket Standar Tim bisa dipilih isinya; centang terbit di kartu tanggal Jadwal (hijau semua, kuning sebagian).",
