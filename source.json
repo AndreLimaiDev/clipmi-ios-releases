@@ -18,10 +18,20 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
+          "NSLocalNetworkUsageDescription": "ClipMI menyinkronkan project dengan HP utamamu lewat Wi-Fi atau hotspot yang sama.",
           "NSPhotoLibraryAddUsageDescription": "ClipMI menyimpan video klip hasil render ke Foto."
         }
       },
       "versions": [
+        {
+          "version": "0.0.1",
+          "buildVersion": "43",
+          "date": "2026-12-02",
+          "localizedDescription": "Sinkron perangkat: Pengaturan › Data › Sinkron perangkat › Ikut perangkat utama, lalu isi alamat dan kode dari HP Android (ClipMI 0.1.4) di Wi-Fi/hotspot yang sama. Project, klip, transkrip, gaya, dan jadwal disamakan; video sumber tidak ikut. Tempel hasil analisis dari aplikasi chat AI kini tetap terbaca walau daftar hashtag/kata kunci kehilangan kurung siku.",
+          "downloadURL": "https://github.com/AndreLimaiDev/clipmi-ios-releases/releases/download/v0.0.1-43/ClipMI-0.0.1-43.ipa",
+          "size": 52650977,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.0.1",
           "buildVersion": "41",
