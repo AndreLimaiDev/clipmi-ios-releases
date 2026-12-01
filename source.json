@@ -25,6 +25,15 @@
       "versions": [
         {
           "version": "0.0.1",
+          "buildVersion": "45",
+          "date": "2026-12-02",
+          "localizedDescription": "Sinkron perangkat lewat QR, seperti WhatsApp Web: Pengaturan › Data › Sinkron perangkat › Ikut perangkat utama menampilkan QR; pindai dari HP Android (ClipMI 0.1.5: Pengaturan › Sinkron perangkat › Pindai QR). iPhone menemukan HP sendiri di Wi-Fi/hotspot yang sama (izinkan akses Jaringan Lokal saat diminta). Alamat dan kode tetap bisa dipakai.",
+          "downloadURL": "https://github.com/AndreLimaiDev/clipmi-ios-releases/releases/download/v0.0.1-45/ClipMI-0.0.1-45.ipa",
+          "size": 52755487,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.0.1",
           "buildVersion": "43",
           "date": "2026-12-02",
           "localizedDescription": "Sinkron perangkat: Pengaturan › Data › Sinkron perangkat › Ikut perangkat utama, lalu isi alamat dan kode dari HP Android (ClipMI 0.1.4) di Wi-Fi/hotspot yang sama. Project, klip, transkrip, gaya, dan jadwal disamakan; video sumber tidak ikut. Tempel hasil analisis dari aplikasi chat AI kini tetap terbaca walau daftar hashtag/kata kunci kehilangan kurung siku.",
