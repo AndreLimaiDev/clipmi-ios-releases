@@ -18,11 +18,21 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "ClipMI menyinkronkan project dengan HP utamamu lewat Wi-Fi atau hotspot yang sama.",
+          "NSCameraUsageDescription": "ClipMI memakai kamera untuk memindai QR sinkron di layar laptop atau HP lain.",
+          "NSLocalNetworkUsageDescription": "ClipMI menyinkronkan project antara iPhone/iPad, HP, dan laptopmu lewat Wi-Fi atau hotspot yang sama.",
           "NSPhotoLibraryAddUsageDescription": "ClipMI menyimpan video klip hasil render ke Foto."
         }
       },
       "versions": [
+        {
+          "version": "0.0.1",
+          "buildVersion": "46",
+          "date": "2026-12-02",
+          "localizedDescription": "iPhone/iPad kini bisa menjadi perangkat utama sinkron: Pengaturan › Data › Sinkron perangkat › Perangkat utama › Pindai QR di layar laptop/HP lain (izinkan Kamera dan Jaringan Lokal). Sinkron berjalan selama ClipMI terbuka. Perubahan kini tiba di perangkat lain dalam beberapa detik; daftar perangkat terpasang menunjukkan mana yang sedang terhubung; editor memberi tahu bila klip diubah di perangkat lain.",
+          "downloadURL": "https://github.com/AndreLimaiDev/clipmi-ios-releases/releases/download/v0.0.1-46/ClipMI-0.0.1-46.ipa",
+          "size": 52832208,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.0.1",
           "buildVersion": "45",
